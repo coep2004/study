@@ -1,0 +1,13 @@
+# Node and package artifacts
+**/node_modules/
+
+# Hardhat artifacts and caches
+**/artifacts/
+**/cache/
+
+# Python caches
+**/__pycache__/
+**/*.pyc
+
+# Env files and secrets
+**/.env
